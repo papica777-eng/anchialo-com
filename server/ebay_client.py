@@ -38,105 +38,105 @@ _SUMMARY_CACHE: dict[str, Any] = {
 EBAY_AU_CATALOG: list[dict[str, Any]] = [
     {
         "sku": "ANCHIALO-GEL-ARNICA",
-        "title": "ANCHIALO Dual Magnesium Gel Arnica 300g | Lake Pomorie Black Sea Lye AU",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Dual Magnesium Gel Arnica 300g | Lake Pomorie Black Sea BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Gel",
         "size": "300g",
         "botanical": "Arnica Montana Flower Extract",
         "image_url": "https://anchialo.com/assets/images/products/06_file_transp.png",
-        "subtitle": "Post-Training Body Ritual & Skin Comfort",
+        "subtitle": "Post-Training Body Ritual & Skin Comfort · Black Friday Deal",
         "summary": "Fast-absorbing cosmetic topical body gel with 253.14 g/L Magnesium Chloride and 70.36 g/L Magnesium Sulfate from Lake Pomorie, enriched with Arnica Montana flower extract.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, GLYCERINE, ARNICA MONTANA FLOWER EXTRACT.",
     },
     {
         "sku": "ANCHIALO-GEL-LAVENDER",
-        "title": "ANCHIALO Dual Magnesium Gel Lavender 300g | Lake Pomorie Black Sea Lye",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Dual Magnesium Gel Lavender 300g | Lake Pomorie Black Sea BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Gel",
         "size": "300g",
         "botanical": "Lavandula Angustifolia Flower Extract",
         "image_url": "https://anchialo.com/assets/images/products/01_file_transp.png",
-        "subtitle": "Calming Evening Ritual & Skin Nourishment",
+        "subtitle": "Calming Evening Ritual & Skin Nourishment · Black Friday Deal",
         "summary": "Calming cosmetic topical body gel combining Lake Pomorie Black Sea magnesium salts with Bulgarian Lavender flower extract for evening massage and skin hydration.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, GLYCERINE, LAVANDULA ANGUSTIFOLIA FLOWER EXTRACT.",
     },
     {
         "sku": "ANCHIALO-GEL-ROSEMARY",
-        "title": "ANCHIALO Dual Magnesium Gel Rosemary 300g | Lake Pomorie Black Sea Lye",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Dual Magnesium Gel Rosemary 300g | Lake Pomorie Black Sea BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Gel",
         "size": "300g",
         "botanical": "Rosmarinus Officinalis Leaf Extract",
         "image_url": "https://anchialo.com/assets/images/products/04_file_transp.png",
-        "subtitle": "Invigorating Massage & Morning Skin Refresh",
+        "subtitle": "Invigorating Massage & Skin Refresh · Black Friday Deal",
         "summary": "Invigorating cosmetic body massage gel uniting 253.14 g/L Magnesium Chloride and 70.36 g/L Magnesium Sulfate with Garden Rosemary extract.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, GLYCERINE, ROSMARINUS OFFICINALIS LEAF POWDER EXTRACT.",
     },
     {
         "sku": "ANCHIALO-GEL-JUNIPER",
-        "title": "ANCHIALO Dual Magnesium Gel Juniper 300g | Lake Pomorie Black Sea Lye AU",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Dual Magnesium Gel Juniper 300g | Lake Pomorie Black Sea BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Gel",
         "size": "300g",
         "botanical": "Juniperus Chinensis Leaf Extract",
         "image_url": "https://anchialo.com/assets/images/products/07_file_transp.png",
-        "subtitle": "Crisp Botanical Massage & Body Refreshment",
+        "subtitle": "Crisp Botanical Massage & Body Care · Black Friday Deal",
         "summary": "Refreshing cosmetic body gel with concentrated Lake Pomorie magnesium salts and Alpine Juniper extract for post-shower and sauna skin care.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, PARFUM, GLYCERINE, JUNIPERUS CHINENSIS LEAF EXTRACT.",
     },
     {
         "sku": "ANCHIALO-GEL-GRAPE",
-        "title": "ANCHIALO Dual Magnesium Gel Red Grape 300g | Lake Pomorie Black Sea Lye",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Dual Magnesium Gel Red Grape 300g | Lake Pomorie Black Sea BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Gel",
         "size": "300g",
         "botanical": "Vitis Vinifera Seed Polyphenol Extract",
         "image_url": "https://anchialo.com/assets/images/products/03_file_transp.png",
-        "subtitle": "Skin Softness & Antioxidant Body Care",
+        "subtitle": "Skin Softness & Antioxidant Body Care · Black Friday Deal",
         "summary": "Revitalizing cosmetic topical body gel formulated with Lake Pomorie dual magnesium minerals and subtle red grape aroma for smooth, hydrated skin.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, PARFUM, GLYCERINE.",
     },
     {
         "sku": "ANCHIALO-OIL-PURE",
-        "title": "ANCHIALO Pure Dual Magnesium Oil 300ml | Unscented Black Sea Brine AU",
-        "price_aud": "49.00",
+        "title": "ANCHIALO Pure Dual Magnesium Oil 300ml | Black Sea Mineral Brine BF SALE",
+        "price_aud": "39.00",
         "qty": 25,
         "formulation": "Oil",
         "size": "300ml",
         "botanical": "100% Pure Unscented Black Sea Mineral Brine",
         "image_url": "https://anchialo.com/assets/images/products/08_file.jpg",
-        "subtitle": "100% Pure Liquid Mineral Brine",
+        "subtitle": "100% Pure Liquid Mineral Brine · Black Friday Deal",
         "summary": "Unscented, concentrated liquid Black Sea mineral brine (luga) from Lake Pomorie. Silky natural glide for body massage or evening mineral foot soaks.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE).",
     },
     {
         "sku": "ANCHIALO-COMBO-STARTER",
-        "title": "ANCHIALO Dual Magnesium Gel 2-Pack 600g | Arnica + Lavender Day & Night",
-        "price_aud": "89.00",
+        "title": "ANCHIALO Dual Magnesium Gel 2-Pack 600g | Arnica + Lavender BF SPECIAL",
+        "price_aud": "79.00",
         "qty": 15,
         "formulation": "Gel",
         "size": "600g (2 x 300g)",
         "botanical": "Arnica Montana + Bulgarian Lavender",
         "image_url": "https://anchialo.com/assets/images/products/05_file.png",
-        "subtitle": "Day & Night 2-Pack · Save $9 AUD",
+        "subtitle": "Day & Night 2-Pack · Black Friday Price Save $19 AUD",
         "summary": "Complete 600g cosmetic body care pair: Arnica Blend (300g) for post-training massage and Lavender Blend (300g) for your calming evening ritual.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, GLYCERINE, ARNICA MONTANA / LAVANDULA ANGUSTIFOLIA.",
     },
     {
         "sku": "ANCHIALO-COMBO-VALUE",
-        "title": "ANCHIALO Dual Magnesium Gel 3-Pack 900g | Arnica Lavender Rosemary AU",
-        "price_aud": "129.00",
+        "title": "ANCHIALO Dual Magnesium Gel 3-Pack 900g | Arnica Lavender Rosemary BF DEAL",
+        "price_aud": "89.00",
         "qty": 15,
         "formulation": "Gel",
         "size": "900g (3 x 300g)",
         "botanical": "Arnica + Lavender + Rosemary",
         "image_url": "https://anchialo.com/assets/images/products/09_file.png",
-        "subtitle": "Best Value 3-Pack · Save $18 AUD",
+        "subtitle": "Best Value 3-Pack · Black Friday Super Deal Save $58 AUD",
         "summary": "Best value 900g cosmetic set featuring Arnica (300g), Lavender (300g), and Rosemary (300g) dual magnesium gels crafted under ISO 22716 GMP.",
         "inci": "AQUA (WATER), MINERALS DERIVED FROM BLACK SEA LYE (MAGNESIUM SULFATE, MAGNESIUM CHLORIDE, SODIUM CHLORIDE), HYDROXYETHYLCELLULOSE, GLYCERINE, BOTANICAL EXTRACTS.",
     },
@@ -547,3 +547,20 @@ async def get_ebay_summary(force: bool = False) -> dict[str, Any]:
     except Exception as exc:
         logger.warning("eBay summary fetch failed: %s", exc)
         return {"configured": True, "status": "ERROR", "error": str(exc)}
+
+
+if __name__ == "__main__":
+    import sys
+    from dotenv import load_dotenv
+
+    load_dotenv()
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "summary"
+    if cmd == "summary":
+        summary_result = asyncio.run(get_ebay_summary(force=True))
+        print(json.dumps(summary_result, indent=2, ensure_ascii=False))
+    elif cmd == "sync":
+        is_dry = "--dry-run" in sys.argv
+        sync_result = asyncio.run(publish_or_revise_catalog(dry_run=is_dry))
+        print(json.dumps(sync_result, indent=2, ensure_ascii=False))
+    else:
+        print(f"Unknown command: {cmd}. Usage: python ebay_client.py [summary|sync [--dry-run]]")
