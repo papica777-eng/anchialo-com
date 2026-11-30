@@ -34,6 +34,9 @@
 
   // Partner QR & Welcome Discount Registry (10% privilege on eligible codes)
   const PROMO_RULES = {
+    BLACKFRIDAY: { label: 'Black Friday Exclusive (20% Off)', discountPct: 20, isPartner: false },
+    BF20: { label: 'Black Friday 20% Off', discountPct: 20, isPartner: false },
+    BF30: { label: 'Black Friday VIP Tier (30% Off)', discountPct: 30, isPartner: false },
     CPT15: { label: 'CPT MMA Partner Privilege (10% Off)', discountPct: 10, isPartner: true },
     RENEGADE15: { label: 'Gym Partner Privilege (10% Off)', discountPct: 10, isPartner: true },
     ABSOLUTE15: { label: 'Gym Partner Privilege (10% Off)', discountPct: 10, isPartner: true },
@@ -730,7 +733,7 @@
 
   function initPartnerAttribution() {
     const params = new URLSearchParams(window.location.search);
-    const refParam = sanitizeCode(params.get('ref') || params.get('partner') || params.get('code'));
+    const refParam = sanitizeCode(params.get('ref') || params.get('partner') || params.get('code') || params.get('promo') || params.get('discount') || params.get('coupon') || params.get('deal'));
     if (refParam) {
       STATE.partnerCode = refParam;
       STATE.promoCode = refParam;
@@ -2483,7 +2486,7 @@
               <li><strong>Специална 1+1 Оферта (${formatPrice(49)}):</strong> Купуваш 1 Магнезиев гел (300g) и получаваш <strong>1 Чисто магнезиево олио/луга (300ml) БЕЗПЛАТНО</strong>!</li>
               <li><strong>Двоен пакет Ден и Нощ — 2-Pack (${formatPrice(89)}):</strong> Спестяваш A$9 + получаваш <strong>БЕЗПЛАТНА експресна доставка</strong> в цяла Австралия (Арника за след спорт + Лавандула за вечерна релаксация, общо 600g).</li>
               <li><strong>Троен пакет — Combat Team 3-Pack (${formatPrice(129)}):</strong> Спестяваш A$18 + <strong>БЕЗПЛАТНА експресна доставка</strong> (3 × 300g бурканчета).</li>
-              <li><strong>Допълнителна 10% Отстъпка:</strong> Активирай промо код <code>FOUNDING10</code> с един клик по-долу!</li>
+              <li><strong>🔥 BLACK FRIDAY 20% ОТСТЪПКА:</strong> Активирай ексклузивен промо код <code>BLACKFRIDAY</code> (-20% OFF върху цялата поръчка)!</li>
             </ul>
             <div class="ai-prod-cards">
               ${miniProductCardHtml('combo-gel-oil', '1+1 БЕЗПЛАТНО Олио')}
@@ -2491,7 +2494,7 @@
               ${miniProductCardHtml('combo-best-value', 'Спести A$18 + Безплатна Доставка')}
             </div>
             <div class="ai-nav-actions">
-              <button type="button" class="ai-nav-btn primary" data-ai-promo="FOUNDING10">🎟️ Активирай -10% Код (FOUNDING10)</button>
+              <button type="button" class="ai-nav-btn primary" data-ai-promo="BLACKFRIDAY">🔥 Активирай Black Friday (-20% Код)</button>
               <button type="button" class="ai-nav-btn" data-ai-nav="#collection" data-ai-cat="combo">🧭 Покажи Пакетните Оферти в Сайта</button>
             </div>
           `;
@@ -2503,7 +2506,7 @@
             <li><strong>1+1 FREE Gel + Pure Oil Deal (${formatPrice(49)}):</strong> Buy 1 Dual Magnesium Gel (300g) and receive <strong>1 Pure Magnesium Oil Brine (300ml) FREE</strong> (600g/ml total for the price of one!).</li>
             <li><strong>Day &amp; Night 2-Pack (${formatPrice(89)}):</strong> Save A$9 + unlock <strong>FREE Australia-Wide Express Shipping</strong> (Arnica for daytime recovery + Lavender for evening wind-down).</li>
             <li><strong>Combat Team &amp; Studio 3-Pack (${formatPrice(129)}):</strong> Save A$18 + <strong>FREE Express Shipping</strong> (900g total).</li>
-            <li><strong>10% Welcome Privilege:</strong> Click below to apply promo code <code>FOUNDING10</code> (-10% OFF) directly to your bag!</li>
+            <li><strong>🔥 BLACK FRIDAY 20% OFF:</strong> Apply exclusive code <code>BLACKFRIDAY</code> (-20% OFF your entire bag)!</li>
           </ul>
           <div class="ai-prod-cards">
             ${miniProductCardHtml('combo-gel-oil', '1+1 FREE Oil Included')}
@@ -2511,7 +2514,7 @@
             ${miniProductCardHtml('combo-best-value', 'Save A$18 + FREE Express Post')}
           </div>
           <div class="ai-nav-actions">
-            <button type="button" class="ai-nav-btn primary" data-ai-promo="FOUNDING10">🎟️ Apply 10% OFF Code (FOUNDING10)</button>
+            <button type="button" class="ai-nav-btn primary" data-ai-promo="BLACKFRIDAY">🔥 Apply Black Friday (-20% OFF Code)</button>
             <button type="button" class="ai-nav-btn" data-ai-nav="#collection" data-ai-cat="combo">🧭 Navigate to Value Bundles</button>
           </div>
         `;
